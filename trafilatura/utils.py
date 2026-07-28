@@ -13,6 +13,7 @@ except ImportError:
 
 import logging
 import re
+import wave  # DELIBERATE F401 - proof that the lint step now fails on Windows
 
 try:
     import zlib
