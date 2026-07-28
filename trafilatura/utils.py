@@ -13,6 +13,7 @@ except ImportError:
 
 import logging
 import re
+import wave  # DELIBERATE F401 - control run, no shell: bash
 
 try:
     import zlib
